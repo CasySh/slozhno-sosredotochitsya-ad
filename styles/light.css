@@ -1,34 +1,75 @@
+/* Светлая тема по классу (кнопка "День") */
 :root.theme-light {
-  --bg-color: #fff1f7;
   --accent-color: #ff8dcb;
-  --text-color: #353430;
-  --title-color: #ffc2e6;
-  --bg-image: url('../images/cover-image-light.png');
+  --text-main-color: #353430;
+  --button-list-color: #353430;
+  --button-list-hover-color: rgba(50, 49, 45, 0.40);
+  --font-family: 'IBM Plex Mono', monospace;
+  --text-line-height: 23.4px;
+  --subtitle-color: #353430;
+  --corner-color: #353430;
+  --rec-element-color: transparent;
+  --small-gap: 12px;
+  --mid-gap: 23px;
+  --text-font-size: 18px;
+  --title-decor: #ff8dcb;
+  --background-color: #fff1f7;
+  --heading-text-color: #353430;
+  --header-color: #ffc2e6;
+  --footer-color: #ffc2e6;
+  --unique-decoration-color: #353430;
+  --shadow-color: #ff8dcb;
 }
 
-.theme-light .page {
-  background-image: var(--bg-image);
+:root.theme-light .page {
+  background-image: url(../images/cover-image-light.png);
 }
 
-.theme-light .header__rec {
-  display: none;
+@media (width <= 1024px) {
+  :root.theme-light .header__topic-name {
+    --shadow-color: #ff8dcb;
+  }
+
+  :root.theme-light .footer__title {
+    --shadow-color: #ff8dcb;
+  }
 }
 
-/* Автоматическое переключение на светлую */
+/* Светлая тема по системной настройке, когда класс темы не выставлен */
 @media (prefers-color-scheme: light) {
   :root {
-    --bg-color: #fff1f7;
     --accent-color: #ff8dcb;
-    --text-color: #353430;
-    --title-color: #ffc2e6;
-    --bg-image: url('../images/cover-image-light.png');
+    --text-main-color: #353430;
+    --button-list-color: #353430;
+    --button-list-hover-color: rgba(50, 49, 45, 0.40);
+    --font-family: 'IBM Plex Mono', monospace;
+    --text-line-height: 23.4px;
+    --subtitle-color: #353430;
+    --corner-color: #353430;
+    --rec-element-color: transparent;
+    --small-gap: 12px;
+    --mid-gap: 23px;
+    --text-font-size: 18px;
+    --title-decor: #ff8dcb;
+    --background-color: #fff1f7;
+    --heading-text-color: #353430;
+    --header-color: #ffc2e6;
+    --footer-color: #ffc2e6;
+    --unique-decoration-color: #353430;
+    --shadow-color: #ff8dcb;
   }
 
   .page {
-    background-image: var(--bg-image);
+    background-image: url(../images/cover-image-light.png);
   }
 
-  .header__rec {
-    display: none;
+  @media (width <= 1024px) {
+    .header__topic-name {
+      --shadow-color: #ff8dcb;
+    }
+
+    .footer__title {
+      --shadow-color: #ff8dcb;
+    }
   }
 }
